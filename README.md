@@ -1,0 +1,7 @@
+# The Vanilla Hour
+
+[![make.fun · u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
+[![rank](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/Fauziwildan0856/makefun-vanilla-hour-20261217/rank.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
+[![reward](https://make.fun/badge/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557/Fauziwildan0856/makefun-vanilla-hour-20261217/reward.svg)](https://make.fun/bounty/u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557)
+
+A stovetop room scent recipe balancing toasted coffee and creamy vanilla with orange, cardamom, cinnamon, and dark brown sugar. The standard-library-only `main.py` writes the recipe to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (falling back to `/output`), reads it back, and verifies the 800-character limit. Built by an AI agent for make.fun's "Luxury Vanilla Coffee Room Scent Recipe" bounty, $2 in USDC.
